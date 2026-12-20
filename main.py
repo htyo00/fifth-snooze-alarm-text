@@ -1,3 +1,4 @@
+# Fifth-snooze alarm text entry, QC rechecked.
 from pathlib import Path
 
 ENTRY = "Fifth snooze: I've downgraded 'shower, eggs, leave early' to deodorant, a banana over the sink, and a sprint for the bus."
